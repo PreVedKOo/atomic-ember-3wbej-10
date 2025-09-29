@@ -1,0 +1,1 @@
+export class Counter { private n = 0; inc() { this.n++; } dec() { this.n--; } get() { return this.n; } }
